@@ -48,3 +48,7 @@ Stored procedures, functions, triggers, transactions, and pagination have varian
 Guides include objectives, commented code, and expected results. SQLite is checked against actual rows; CI is configured to also execute scripts on PostgreSQL 17, MySQL 8.4, and SQL Server 2022. Each engine is a separate check; passing SQLite does not establish compatibility with the others.
 
 [SQLite](https://www.sqlite.org/lang.html) · [SQL Server](https://learn.microsoft.com/en-us/sql/t-sql/language-reference) · [MySQL](https://dev.mysql.com/doc/refman/8.4/en/) · [PostgreSQL](https://www.postgresql.org/docs/17/tutorial.html)
+
+## Memory and resources
+
+[Garbage collection and memory cleanup](MEMORY.en.md) explains what the runtime does and what you must release explicitly.

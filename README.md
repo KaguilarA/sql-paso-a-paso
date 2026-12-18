@@ -48,3 +48,7 @@ Stored procedures, funciones, triggers, transacciones y paginación tienen varia
 Las guías incluyen objetivos, código comentado y resultados esperados. SQLite se comprueba con resultados reales; CI está configurado para ejecutar además los scripts en PostgreSQL 17, MySQL 8.4 y SQL Server 2022. La ejecución en cada motor es una comprobación separada; pasar SQLite no demuestra compatibilidad con los otros.
 
 [SQLite](https://www.sqlite.org/lang.html) · [SQL Server](https://learn.microsoft.com/en-us/sql/t-sql/language-reference) · [MySQL](https://dev.mysql.com/doc/refman/8.4/en/) · [PostgreSQL](https://www.postgresql.org/docs/17/tutorial.html)
+
+## Memoria y recursos
+
+[Garbage collector y limpieza de memoria](MEMORIA.md) explica qué hace el runtime y qué debes liberar explícitamente.
