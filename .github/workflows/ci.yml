@@ -1,0 +1,86 @@
+name: SQL lessons
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  sqlite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/verify.py
+  postgresql:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: local-learning-only
+          POSTGRES_DB: sql_learning
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y postgresql-client
+      - name: Execute all PostgreSQL lessons
+        env:
+          PGPASSWORD: local-learning-only
+        run: |
+          for lesson in $(seq 1 18); do
+            python tools/run_engine.py postgresql "$lesson" --database sql_learning --user postgres
+          done
+  mysql:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: local-learning-only
+          MYSQL_DATABASE: sql_learning
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -h localhost -plocal-learning-only" --health-interval=10s --health-timeout=5s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y mysql-client
+      - name: Execute all MySQL lessons
+        env:
+          MYSQL_PWD: local-learning-only
+        run: |
+          for lesson in $(seq 1 18); do
+            python tools/run_engine.py mysql "$lesson" --database sql_learning --user root --host 127.0.0.1
+          done
+  sqlserver:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: mcr.microsoft.com/mssql/server:2022-latest
+        env:
+          ACCEPT_EULA: 'Y'
+          MSSQL_SA_PASSWORD: 'Learning_SQL_2026!'
+        options: >-
+          --health-cmd="/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P 'Learning_SQL_2026!' -Q 'SELECT 1' -C -b" --health-interval=10s --health-timeout=5s --health-retries=30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Execute all SQL Server lessons in a disposable database
+        env:
+          MSSQL_SA_PASSWORD: 'Learning_SQL_2026!'
+        shell: bash
+        run: |
+          DB_CONTAINER=$(docker ps --filter ancestor=mcr.microsoft.com/mssql/server:2022-latest -q)
+          docker exec "$DB_CONTAINER" /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -Q 'CREATE DATABASE sql_learning' -C -b
+          for lesson in $(seq 1 18); do
+            python tools/render.py sqlserver "$lesson" | docker exec -i "$DB_CONTAINER" /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -d sql_learning -C -b
+          done

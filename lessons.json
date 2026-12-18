@@ -1,0 +1,392 @@
+[
+  {
+    "number": 1,
+    "slug": "concepts",
+    "folder": "leccion1_concepts",
+    "scripts": {
+      "sqlite": "example/leccion1_concepts/_concepts.sql",
+      "postgresql": "example/leccion1_concepts/_concepts.sql",
+      "mysql": "example/leccion1_concepts/_concepts.sql",
+      "sqlserver": "example/leccion1_concepts/_concepts.sql"
+    },
+    "expected": [
+      [
+        1,
+        "Ana",
+        "CR"
+      ],
+      [
+        2,
+        "Ben",
+        "MX"
+      ],
+      [
+        3,
+        "Cami",
+        null
+      ]
+    ],
+    "title_es": "Bases de datos y modelo relacional",
+    "title_en": "Databases and the relational model"
+  },
+  {
+    "number": 2,
+    "slug": "types_constraints",
+    "folder": "leccion2_types_constraints",
+    "scripts": {
+      "sqlite": "example/leccion2_types_constraints/_types_constraints.sql",
+      "postgresql": "example/leccion2_types_constraints/_types_constraints.sql",
+      "mysql": "example/leccion2_types_constraints/_types_constraints.sql",
+      "sqlserver": "example/leccion2_types_constraints/_types_constraints.sql"
+    },
+    "expected": [
+      [
+        1,
+        "learning",
+        2
+      ]
+    ],
+    "title_es": "Tipos y restricciones",
+    "title_en": "Types and constraints"
+  },
+  {
+    "number": 3,
+    "slug": "insert",
+    "folder": "leccion3_insert",
+    "scripts": {
+      "sqlite": "example/leccion3_insert/_insert.sql",
+      "postgresql": "example/leccion3_insert/_insert.sql",
+      "mysql": "example/leccion3_insert/_insert.sql",
+      "sqlserver": "example/leccion3_insert/_insert.sql"
+    },
+    "expected": [
+      [
+        4,
+        "Dani"
+      ]
+    ],
+    "title_es": "Insertar filas",
+    "title_en": "Inserting rows"
+  },
+  {
+    "number": 4,
+    "slug": "filtering",
+    "folder": "leccion4_filtering",
+    "scripts": {
+      "sqlite": "example/leccion4_filtering/_filtering.sql",
+      "postgresql": "example/leccion4_filtering/_filtering.sql",
+      "mysql": "example/leccion4_filtering/_filtering.sql",
+      "sqlserver": "example/leccion4_filtering/_filtering.sql"
+    },
+    "expected": [
+      [
+        "Ana"
+      ]
+    ],
+    "title_es": "Filtrado de datos",
+    "title_en": "Filtering data"
+  },
+  {
+    "number": 5,
+    "slug": "ordering",
+    "folder": "leccion5_ordering",
+    "scripts": {
+      "sqlite": "example/leccion5_ordering/sqlite/_ordering.sql",
+      "postgresql": "example/leccion5_ordering/postgresql/_ordering.sql",
+      "mysql": "example/leccion5_ordering/mysql/_ordering.sql",
+      "sqlserver": "example/leccion5_ordering/sqlserver/_ordering.sql"
+    },
+    "expected": [
+      [
+        1,
+        120
+      ],
+      [
+        2,
+        80
+      ]
+    ],
+    "title_es": "Orden y paginación",
+    "title_en": "Ordering and pagination"
+  },
+  {
+    "number": 6,
+    "slug": "update_delete",
+    "folder": "leccion6_update_delete",
+    "scripts": {
+      "sqlite": "example/leccion6_update_delete/_update_delete.sql",
+      "postgresql": "example/leccion6_update_delete/_update_delete.sql",
+      "mysql": "example/leccion6_update_delete/_update_delete.sql",
+      "sqlserver": "example/leccion6_update_delete/_update_delete.sql"
+    },
+    "expected": [
+      [
+        1,
+        "paid"
+      ],
+      [
+        2,
+        "paid"
+      ]
+    ],
+    "title_es": "Actualizar y eliminar",
+    "title_en": "Updating and deleting"
+  },
+  {
+    "number": 7,
+    "slug": "aggregation",
+    "folder": "leccion7_aggregation",
+    "scripts": {
+      "sqlite": "example/leccion7_aggregation/_aggregation.sql",
+      "postgresql": "example/leccion7_aggregation/_aggregation.sql",
+      "mysql": "example/leccion7_aggregation/_aggregation.sql",
+      "sqlserver": "example/leccion7_aggregation/_aggregation.sql"
+    },
+    "expected": [
+      [
+        1,
+        2,
+        200
+      ]
+    ],
+    "title_es": "Agrupaciones y agregados",
+    "title_en": "Grouping and aggregates"
+  },
+  {
+    "number": 8,
+    "slug": "joins",
+    "folder": "leccion8_joins",
+    "scripts": {
+      "sqlite": "example/leccion8_joins/_joins.sql",
+      "postgresql": "example/leccion8_joins/_joins.sql",
+      "mysql": "example/leccion8_joins/_joins.sql",
+      "sqlserver": "example/leccion8_joins/_joins.sql"
+    },
+    "expected": [
+      [
+        "Ana",
+        2
+      ],
+      [
+        "Ben",
+        1
+      ],
+      [
+        "Cami",
+        0
+      ]
+    ],
+    "title_es": "Relaciones y joins",
+    "title_en": "Relationships and joins"
+  },
+  {
+    "number": 9,
+    "slug": "nulls",
+    "folder": "leccion9_nulls",
+    "scripts": {
+      "sqlite": "example/leccion9_nulls/_nulls.sql",
+      "postgresql": "example/leccion9_nulls/_nulls.sql",
+      "mysql": "example/leccion9_nulls/_nulls.sql",
+      "sqlserver": "example/leccion9_nulls/_nulls.sql"
+    },
+    "expected": [
+      [
+        "Cami",
+        "unknown"
+      ]
+    ],
+    "title_es": "NULL y lógica de tres valores",
+    "title_en": "NULL and three-valued logic"
+  },
+  {
+    "number": 10,
+    "slug": "subqueries",
+    "folder": "leccion10_subqueries",
+    "scripts": {
+      "sqlite": "example/leccion10_subqueries/_subqueries.sql",
+      "postgresql": "example/leccion10_subqueries/_subqueries.sql",
+      "mysql": "example/leccion10_subqueries/_subqueries.sql",
+      "sqlserver": "example/leccion10_subqueries/_subqueries.sql"
+    },
+    "expected": [
+      [
+        "Ana"
+      ],
+      [
+        "Ben"
+      ]
+    ],
+    "title_es": "Subconsultas y EXISTS",
+    "title_en": "Subqueries and EXISTS"
+  },
+  {
+    "number": 11,
+    "slug": "cte_window",
+    "folder": "leccion11_cte_window",
+    "scripts": {
+      "sqlite": "example/leccion11_cte_window/_cte_window.sql",
+      "postgresql": "example/leccion11_cte_window/_cte_window.sql",
+      "mysql": "example/leccion11_cte_window/_cte_window.sql",
+      "sqlserver": "example/leccion11_cte_window/_cte_window.sql"
+    },
+    "expected": [
+      [
+        1,
+        120,
+        1
+      ],
+      [
+        2,
+        80,
+        2
+      ]
+    ],
+    "title_es": "CTE y funciones de ventana",
+    "title_en": "CTEs and window functions"
+  },
+  {
+    "number": 12,
+    "slug": "transactions",
+    "folder": "leccion12_transactions",
+    "scripts": {
+      "sqlite": "example/leccion12_transactions/sqlite/_transactions.sql",
+      "postgresql": "example/leccion12_transactions/postgresql/_transactions.sql",
+      "mysql": "example/leccion12_transactions/mysql/_transactions.sql",
+      "sqlserver": "example/leccion12_transactions/sqlserver/_transactions.sql"
+    },
+    "expected": [
+      [
+        2,
+        "pending"
+      ]
+    ],
+    "title_es": "Transacciones y savepoints",
+    "title_en": "Transactions and savepoints"
+  },
+  {
+    "number": 13,
+    "slug": "views",
+    "folder": "leccion13_views",
+    "scripts": {
+      "sqlite": "example/leccion13_views/_views.sql",
+      "postgresql": "example/leccion13_views/_views.sql",
+      "mysql": "example/leccion13_views/_views.sql",
+      "sqlserver": "example/leccion13_views/sqlserver/_views.sql"
+    },
+    "expected": [
+      [
+        1,
+        120
+      ],
+      [
+        3,
+        50
+      ]
+    ],
+    "title_es": "Vistas",
+    "title_en": "Views"
+  },
+  {
+    "number": 14,
+    "slug": "indexes",
+    "folder": "leccion14_indexes",
+    "scripts": {
+      "sqlite": "example/leccion14_indexes/_indexes.sql",
+      "postgresql": "example/leccion14_indexes/_indexes.sql",
+      "mysql": "example/leccion14_indexes/_indexes.sql",
+      "sqlserver": "example/leccion14_indexes/_indexes.sql"
+    },
+    "expected": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "title_es": "Índices y planes",
+    "title_en": "Indexes and plans"
+  },
+  {
+    "number": 15,
+    "slug": "functions",
+    "folder": "leccion15_functions",
+    "scripts": {
+      "sqlite": "example/leccion15_functions/sqlite/_functions.sql",
+      "postgresql": "example/leccion15_functions/postgresql/_functions.sql",
+      "mysql": "example/leccion15_functions/mysql/_functions.sql",
+      "sqlserver": "example/leccion15_functions/sqlserver/_functions.sql"
+    },
+    "expected": [
+      [
+        90
+      ]
+    ],
+    "title_es": "Funciones SQL",
+    "title_en": "SQL functions"
+  },
+  {
+    "number": 16,
+    "slug": "stored_procedures",
+    "folder": "leccion16_stored_procedures",
+    "scripts": {
+      "sqlite": "example/leccion16_stored_procedures/sqlite/_stored_procedures.sql",
+      "postgresql": "example/leccion16_stored_procedures/postgresql/_stored_procedures.sql",
+      "mysql": "example/leccion16_stored_procedures/mysql/_stored_procedures.sql",
+      "sqlserver": "example/leccion16_stored_procedures/sqlserver/_stored_procedures.sql"
+    },
+    "expected": [
+      [
+        2,
+        "paid"
+      ]
+    ],
+    "title_es": "Stored procedures y alternativas",
+    "title_en": "Stored procedures and alternatives"
+  },
+  {
+    "number": 17,
+    "slug": "triggers",
+    "folder": "leccion17_triggers",
+    "scripts": {
+      "sqlite": "example/leccion17_triggers/sqlite/_triggers.sql",
+      "postgresql": "example/leccion17_triggers/postgresql/_triggers.sql",
+      "mysql": "example/leccion17_triggers/mysql/_triggers.sql",
+      "sqlserver": "example/leccion17_triggers/sqlserver/_triggers.sql"
+    },
+    "expected": [
+      [
+        2,
+        "pending",
+        "paid"
+      ]
+    ],
+    "title_es": "Triggers y auditoría",
+    "title_en": "Triggers and auditing"
+  },
+  {
+    "number": 18,
+    "slug": "oop_relational",
+    "folder": "leccion18_oop_relational",
+    "scripts": {
+      "sqlite": "example/leccion18_oop_relational/_oop_relational.sql",
+      "postgresql": "example/leccion18_oop_relational/_oop_relational.sql",
+      "mysql": "example/leccion18_oop_relational/_oop_relational.sql",
+      "sqlserver": "example/leccion18_oop_relational/_oop_relational.sql"
+    },
+    "expected": [
+      [
+        1,
+        "Ana",
+        200
+      ],
+      [
+        2,
+        "Ben",
+        50
+      ]
+    ],
+    "title_es": "Objetos frente al modelo relacional",
+    "title_en": "Objects versus the relational model"
+  }
+]
